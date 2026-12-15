@@ -44,5 +44,18 @@
     "ts-node": "~4.1.0",
     "tslint": "~5.9.1",
     "typescript": "~2.5.3"
+  },
+  "overrides": {
+    "ansi-html@0.0": "0.0.9",
+    "follow-redirects@1": "1.16.3",
+    "form-data@2": "2.5.7",
+    "loader-utils@1": "1.4.2",
+    "minimatch@3": "3.1.5",
+    "qs@6": "6.17.2",
+    "semver@5": "5.7.3",
+    "socket.io@2": "2.5.1",
+    "socket.io-parser@3": "3.4.5",
+    "underscore@1": "1.13.8",
+    "xmlhttprequest-ssl@1": "1.6.3"
   }
 }
